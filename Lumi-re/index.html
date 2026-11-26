@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière — салон красоты в Воронеже</title>
+  <meta name="description" content="Сложные окрашивания, стрижки, маникюр и педикюр. Демонстрационный концепт." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Lumière — на главную">
+        <span class="logo__mark">L</span>
+        <span class="logo__text">Lumière</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#master">Мастер</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a class="phone" href="tel:+79000000000">+7 (900) 000-00-00</a>
+        <a class="btn btn--primary btn--small" href="#contacts">Записаться</a>
+      </div>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#services">Услуги</a>
+      <a href="#master">Мастер</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a class="phone" href="tel:+79000000000">+7 (900) 000-00-00</a>
+      <a class="btn btn--primary" href="#contacts">Записаться</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__fallback" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Салон красоты · Воронеж</p>
+        <h1 class="hero__title">Lumière</h1>
+        <p class="hero__subtitle">Сложные окрашивания, стрижки и уход. Цвет, который живёт вместе с вами.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--large" href="#contacts">Записаться</a>
+          <a class="btn btn--ghost" href="#services">Смотреть услуги</a>
+        </div>
+        <div class="hero__badges">
+          <span class="badge">Профессиональная косметика</span>
+          <span class="badge">Сертифицированный колорист</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Услуги</p>
+          <h2 class="section__title">Что мы делаем</h2>
+          <p class="section__lead">Каждая услуга — это диалог о вашем образе, а не шаблон.</p>
+        </div>
+        <div class="services">
+          <article class="service-card reveal" data-tilt>
+            <div class="service-card__icon" aria-hidden="true">🎨</div>
+            <h3>Окрашивание</h3>
+            <p>Сложные техники: airtouch, balayage, тонирование, коррекция цвета.</p>
+            <span class="service-card__price">от 4 500 ₽</span>
+          </article>
+          <article class="service-card reveal" data-tilt>
+            <div class="service-card__icon" aria-hidden="true">✂️</div>
+            <h3>Стрижки женские</h3>
+            <p>Форма, которая держится без укладки. Консультация по уходу включена.</p>
+            <span class="service-card__price">от 2 200 ₽</span>
+          </article>
+          <article class="service-card reveal" data-tilt>
+            <div class="service-card__icon" aria-hidden="true">💇‍♂️</div>
+            <h3>Стрижки мужские</h3>
+            <p>Классика и современные формы, работа с текстурой и бородой.</p>
+            <span class="service-card__price">от 1 500 ₽</span>
+          </article>
+          <article class="service-card reveal" data-tilt>
+            <div class="service-card__icon" aria-hidden="true">🌿</div>
+            <h3>Причёски</h3>
+            <p>Вечерние укладки, свадебные образы, локоны и гладкие пучки.</p>
+            <span class="service-card__price">от 3 000 ₽</span>
+          </article>
+          <article class="service-card reveal" data-tilt>
+            <div class="service-card__icon" aria-hidden="true">💅</div>
+            <h3>Маникюр</h3>
+            <p>Аппаратный маникюр, укрепление, дизайн и покрытие гель-лаком.</p>
+            <span class="service-card__price">от 1 800 ₽</span>
+          </article>
+          <article class="service-card reveal" data-tilt>
+            <div class="service-card__icon" aria-hidden="true">🦶</div>
+            <h3>Педикюр</h3>
+            <p>Аппаратный педикюр, уход за стопами, покрытие и реставрация ногтей.</p>
+            <span class="service-card__price">от 2 200 ₽</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="master">
+      <div class="container">
+        <div class="master reveal">
+          <div class="master__visual">
+            <div class="master__ring">
+              <div class="master__avatar" aria-hidden="true">А</div>
+            </div>
+          </div>
+          <div class="master__content">
+            <p class="section__eyebrow">Топ-мастер</p>
+            <h2 class="section__title">Алина</h2>
+            <p class="master__role">Колорист · сложные окрашивания</p>
+            <p>Специализируется на многомерных блондах, airtouch и восстановлении цвета после неудачных окрашиваний. Работает с пористыми и тонкими волосами, подбирает уход под структуру.</p>
+            <ul class="master__facts">
+              <li>Опыт — 8 лет</li>
+              <li>Сертификат колориста</li>
+              <li>Более 1 200 клиентов</li>
+            </ul>
+            <a class="btn btn--primary" href="#contacts">Записаться к Алине</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Отзывы</p>
+          <h2 class="section__title">Нам доверяют</h2>
+          <div class="rating" aria-label="Рейтинг 4.9 из 5, 118 оценок, 32 отзыва">
+            <span class="rating__stars" aria-hidden="true">★★★★★</span>
+            <span class="rating__value">4.9</span>
+            <span class="rating__meta">118 оценок · 32 отзыва</span>
+          </div>
+        </div>
+        <div class="carousel" id="reviewsCarousel">
+          <div class="carousel__track" id="reviewsTrack" tabindex="0" aria-label="Карусель отзывов">
+            <article class="review-card reveal">
+              <div class="review-card__head">
+                <div class="review-card__avatar" aria-hidden="true">М</div>
+                <div>
+                  <p class="review-card__name">Мария</p>
+                  <time class="review-card__date" datetime="2025-11-25">25.11.2025</time>
+                </div>
+              </div>
+              <p class="review-card__stars" aria-label="5 из 5">★★★★★</p>
+              <p class="review-card__text">Делала airtouch у Алины — цвет получился мягким, без резких переходов. Через месяц всё ещё выглядит дорого.</p>
+            </article>
+            <article class="review-card reveal">
+              <div class="review-card__head">
+                <div class="review-card__avatar" aria-hidden="true">Е</div>
+                <div>
+                  <p class="review-card__name">Екатерина</p>
+                  <time class="review-card__date" datetime="2025-11-18">18.11.2025</time>
+                </div>
+              </div>
+              <p class="review-card__stars" aria-label="5 из 5">★★★★★</p>
+              <p class="review-card__text">Маникюр аккуратный, покрытие держится третью неделю. Отдельное спасибо за атмосферу и кофе.</p>
+            </article>
+            <article class="review-card reveal">
+              <div class="review-card__head">
+                <div class="review-card__avatar" aria-hidden="true">О</div>
+                <div>
+                  <p class="review-card__name">Ольга</p>
+                  <time class="review-card__date" datetime="2025-11-10">10.11.2025</time>
+                </div>
+              </div>
+              <p class="review-card__stars" aria-label="4 из 5">★★★★☆</p>
+              <p class="review-card__text">Стрижка отличная, но пришлось немного подождать. В целом вернусь ещё.</p>
+            </article>
+            <article class="review-card reveal">
+              <div class="review-card__head">
+                <div class="review-card__avatar" aria-hidden="true">Д</div>
+                <div>
+                  <p class="review-card__name">Дарья</p>
+                  <time class="review-card__date" datetime="2025-11-02">02.11.2025</time>
+                </div>
+              </div>
+              <p class="review-card__stars" aria-label="5 из 5">★★★★★</p>
+              <p class="review-card__text">Пришла с рыжиной после другого салона — Алина вытянула в холодный блонд без жёлтизны.</p>
+            </article>
+            <article class="review-card reveal">
+              <div class="review-card__head">
+                <div class="review-card__avatar" aria-hidden="true">С</div>
+                <div>
+                  <p class="review-card__name">Светлана</p>
+                  <time class="review-card__date" datetime="2025-10-27">27.10.2025</time>
+                </div>
+              </div>
+              <p class="review-card__stars" aria-label="5 из 5">★★★★★</p>
+              <p class="review-card__text">Педикюр без боли и спешки. Видно, что мастер думает о результате, а не о скорости.</p>
+            </article>
+          </div>
+          <div class="carousel__controls">
+            <button class="carousel__btn" id="prevReview" aria-label="Предыдущий отзыв">←</button>
+            <button class="carousel__btn" id="nextReview" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+        <div class="review-cta reveal">
+          <p>Чтобы оставить отзыв, нужен вход в личный кабинет.</p>
+          <a class="btn btn--ghost" href="#contacts">Оставить отзыв</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info reveal">
+          <p class="section__eyebrow">Контакты</p>
+          <h2 class="section__title">Приходите</h2>
+          <address class="contacts__address">
+            Воронеж, ул. Осиновая, 11<br />
+            <span class="muted">Демонстрационный адрес</span>
+          </address>
+          <p class="contacts__hours">Ежедневно 10:00–21:00</p>
+          <a class="btn btn--primary" href="tel:+79000000000">Позвонить</a>
+          <p class="contacts__note muted">Телефон демонстрационный. Кнопка записи ведёт на форму.</p>
+        </div>
+        <div class="contacts__map reveal">
+          <iframe
+            title="Карта — демонстрационный адрес"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=39.1%2C51.6%2C39.3%2C51.7&layer=mapnik"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__brand">Lumière</p>
+        <p class="muted">Демонстрационный концепт. Все данные вымышлены.</p>
+      </div>
+      <div class="footer__partners">
+        <span class="badge">Профессиональная косметика</span>
+        <span class="badge">Сертифицированный колорист</span>
+      </div>
+      <div class="footer__social">
+        <a href="#" aria-label="Соцсеть (демо)">VK</a>
+        <a href="#" aria-label="Соцсеть (демо)">TG</a>
+      </div>
+      <p class="footer__copy">© 2025 Lumière. Концепт для портфолио.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
